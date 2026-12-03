@@ -1,0 +1,58 @@
+:root {
+  --ink: #1d1b19;
+  --muted: #5f5a54;
+  --rule: #ddd6cc;
+  --paper: #fbf9f5;
+  --accent: #8a1c1c; /* rubric red */
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "EB Garamond", Garamond, "Iowan Old Style", Georgia, serif;
+  font-size: 1.15rem;
+  line-height: 1.55;
+}
+
+.wrap { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem; }
+
+.site-header { border-bottom: 1px solid var(--rule); padding: 3rem 0 2rem; }
+.eyebrow {
+  margin: 0 0 .5rem;
+  color: var(--accent);
+  font-variant: small-caps;
+  letter-spacing: .08em;
+}
+h1 { margin: 0; font-size: 2rem; font-weight: 500; line-height: 1.2; }
+
+h2 {
+  margin: 2.5rem 0 .75rem;
+  color: var(--accent);
+  font-size: 1.3rem;
+  font-weight: 500;
+  font-variant: small-caps;
+  letter-spacing: .05em;
+}
+
+.intro { margin-top: 2rem; }
+
+.resources { list-style: none; margin: 0; padding: 0; }
+.resources li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: .1rem 1rem;
+  padding: .7rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.resources .title { font-weight: 600; }
+.resources .note { grid-column: 1; color: var(--muted); font-size: .95rem; }
+.resources .links { grid-column: 2; grid-row: 1 / span 2; align-self: center; white-space: nowrap; }
+.resources .links a { margin-left: .75rem; }
+
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+a.placeholder { color: var(--muted); }
+
+.site-footer { margin-top: 4rem; border-top: 1px solid var(--rule); padding: 1.5rem 0 3rem; color: var(--muted); font-size: .95rem; }
