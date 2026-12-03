@@ -21,21 +21,54 @@
     </section>
 
     <!--
-      Resource list. Each section is a group; each <li> is one chant or resource.
-      Copy the sample entry and fill in the title, a short note, and links to files in /files.
+      HOW TO ADD AN ENTRY
+      Copy one <article class="entry"> block and change the title, note, video and links.
+      Files live in the /files folder. Leave out the <video> if there is no recording.
     -->
-    <section class="group">
-      <h2>Resources</h2>
-      <ul class="resources">
-        <li>
-          <span class="title">Sample entry</span>
-          <span class="note">Replace with a chant or resource from your list.</span>
-          <span class="links">
-            <a href="#" class="placeholder">PDF</a>
-            <a href="#" class="placeholder">Audio</a>
-          </span>
-        </li>
-      </ul>
+
+    <section class="group" id="ordinary">
+      <h2>Ordinary</h2>
+
+      <article class="entry" id="o-lord-open-my-lips">
+        <h3>O Lord, open my lips</h3>
+        <p class="note">Invitatory verse, which begins the first Hour of the day.</p>
+        <video controls preload="metadata" playsinline>
+          <source src="files/Ordinary-O_Lord.mp4#t=0.1" type="video/mp4">
+          <a href="files/Ordinary-O_Lord.mp4">Watch the video</a>.
+        </video>
+        <ul class="downloads">
+          <li><a href="files/Ordinary-O_Lord.pdf" target="_blank" rel="noopener">Score <span>PDF · full page</span></a></li>
+          <li><a href="files/Ordinary-O_Lord-crop.pdf" target="_blank" rel="noopener">Score <span>PDF · cropped for booklets</span></a></li>
+          <li><a href="files/Ordinary-O_Lord.m4a" download>Audio <span>M4A</span></a></li>
+        </ul>
+      </article>
+
+      <article class="entry" id="o-god-come-to-my-assistance">
+        <h3>O God, come to my assistance</h3>
+        <p class="note">Introductory verse, which begins each Hour.</p>
+        <video controls preload="metadata" playsinline>
+          <source src="files/Ordinary-O_God.mp4#t=0.1" type="video/mp4">
+          <a href="files/Ordinary-O_God.mp4">Watch the video</a>.
+        </video>
+        <ul class="downloads">
+          <li><a href="files/Ordinary-O_God.pdf" target="_blank" rel="noopener">Score <span>PDF · full page</span></a></li>
+          <li><a href="files/Ordinary-O_God-crop.pdf" target="_blank" rel="noopener">Score <span>PDF · cropped for booklets</span></a></li>
+          <li><a href="files/Ordinary-O_God.m4a" download>Audio <span>M4A</span></a></li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="group" id="other">
+      <h2>Other Resources</h2>
+
+      <article class="entry" id="o-sacred-banquet">
+        <h3>O Sacred Banquet</h3>
+        <p class="note">Antiphon, versicle and prayer of the Blessed Sacrament, on printable cards to cut apart.</p>
+        <ul class="downloads">
+          <li><a href="files/O_Sacred_Banquet_Regular_Size.pdf" target="_blank" rel="noopener">Cards <span>PDF · regular size, 8 per page</span></a></li>
+          <li><a href="files/O_Sacred_Banquet_Large_Print.pdf" target="_blank" rel="noopener">Cards <span>PDF · large print, 4 per page</span></a></li>
+        </ul>
+      </article>
     </section>
   </main>
 
